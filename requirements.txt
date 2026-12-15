@@ -1,0 +1,5 @@
+pymupdf>=1.24
+pillow>=10.0
+pytesseract>=0.3.10
+ftfy>=6.2
+regex>=2023.0
