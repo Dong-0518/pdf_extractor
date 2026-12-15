@@ -1,7 +1,6 @@
-# elaeagnaceae-pdf-ocr
+# pdf-extrator
 
-把分类学文献 PDF 转成可供 [FloraTraiter](https://github.com/rafelafrance/FloraTraiter) 解析的纯文本。
-本仓库只放脚本，不含任何文献 PDF、页面图像或提取结果。
+把分类学文献 PDF 转成可解析的纯文本。
 
 流程参照 FloraTraiter 的 PDF 预处理方案（Folk 等，2024，*Applications in Plant Sciences*），
 原论文流程为：
